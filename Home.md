@@ -1,1 +1,1 @@
-![Stuff](http://www.katesprague.codes:8080/job/BrainGrid AutomatedTesting/badge/icon)
+![Stuff](http://www.katesprague.codes:8080/job/BrainGrid%20AutomatedTesting/badge/icon)
