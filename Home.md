@@ -1,1 +1,1 @@
-[![Build Status](http://www.katesprague.codes:8080/buildStatus/icon?job=BrainGrid_AutomatedTesting)](http://www.katesprague.codes:8080/job/BrainGrid_AutomatedTesting/)
+[![Build Status](http://www.katesprague.codes:8080/job/BrainGrid_AutomatedTesting/badge/icon)](http://www.katesprague.codes:8080/job/BrainGrid_AutomatedTesting)
