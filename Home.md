@@ -1,2 +1,1 @@
-Welcome to the ToolEvaluationForResearch wiki!
-[![Build Status](http://www.katesprague.codes:8080/buildStatus/icon?job=BrainGrid AutomatedTesting)](http://www.katesprague.codes:8080/job/BrainGrid AutomatedTesting)
+![Stuff](http://www.katesprague.codes:8080/job/BrainGrid AutomatedTesting/badge/icon)
